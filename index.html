@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-container">
+            <h1>Cadastro / Login</h1>
+            
+            <!-- Form de Cadastro -->
+            <div id="signup-form" class="form-section">
+                <h2>Criar Conta</h2>
+                <form id="signupForm">
+                    <div class="input-group">
+                        <label for="signup-name">Nome</label>
+                        <input type="text" id="signup-name" name="name" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="signup-email">Email</label>
+                        <input type="email" id="signup-email" name="email" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="signup-password">Senha</label>
+                        <input type="password" id="signup-password" name="password" required>
+                    </div>
+                    <button type="submit" class="btn">Cadastrar</button>
+                </form>
+                <p class="toggle-text">Já tem uma conta? <a href="#" id="show-login">Fazer Login</a></p>
+            </div>
+
+            <!-- Form de Login -->
+            <div id="login-form" class="form-section hidden">
+                <h2>Entrar</h2>
+                <form id="loginForm">
+                    <div class="input-group">
+                        <label for="login-email">Email</label>
+                        <input type="email" id="login-email" name="email" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="login-password">Senha</label>
+                        <input type="password" id="login-password" name="password" required>
+                    </div>
+                    <button type="submit" class="btn">Entrar</button>
+                </form>
+                <p class="toggle-text">Não tem uma conta? <a href="#" id="show-signup">Cadastrar</a></p>
+            </div>
+
+            <!-- Área do usuário logado -->
+            <div id="user-area" class="hidden">
+                <h2>Bem-vindo, <span id="user-name"></span>!</h2>
+                <p>Email: <span id="user-email"></span></p>
+                <button id="logout-btn" class="btn btn-secondary">Sair</button>
+            </div>
+
+            <div id="message" class="message"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
